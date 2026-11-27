@@ -1,4 +1,6 @@
 ---
+permalink: /colophon/
+layout: note
 title: Colophon
 description: A brief account of the process of creating this website.
 header_title: ↩ Home
@@ -18,10 +20,6 @@ their landing page.
 
 As the creator of the site, you have the power to decide which version of
 yourself people see when they land on your site.
-
-```Java
-System.out.println("Hello-World!");
-```
 
 # On the Shoulders of Giants
 
